@@ -725,7 +725,6 @@ Project-owned software and associated documentation are provided under the **[MI
 - **Ausaf Ul Islam** — Team Owner
 - **Jazib Khan**
 - **Afaq Ul Islam**
-- **Qurratulain Mughal**
 
 Names and the Team Owner designation are listed in the [official public member roster](https://www.spaceappschallenge.org/2026/find-a-team/nasa-warriors/?tab=members). No additional individual roles, MissionX responsibilities or profile links are listed in that view.
 
